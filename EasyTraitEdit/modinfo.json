@@ -1,0 +1,14 @@
+{
+    "$schema": "https://moddbcdn.vintagestory.at/schema/modinfo.latest.json",
+    "type": "Code",
+    "modid": "easytraitedit",
+    "name": "EasyTraitEdit",
+    "authors": [
+        "plinyvic"
+    ],
+    "description": "Adds server-side commands for granting/revoking traits from players.",
+    "version": "1.0.0",
+    "dependencies": {
+        "game": "1.21.0"
+    }
+}

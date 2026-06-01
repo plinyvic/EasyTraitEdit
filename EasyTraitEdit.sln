@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EasyTraitEdit", "EasyTraitEdit\EasyTraitEdit.csproj", "{80E1FACD-CAB3-4525-A7FA-DB98B00FBEBE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CakeBuild", "ZZCakeBuild\CakeBuild.csproj", "{89CBED3F-C578-4696-BFB1-755F20B7A0C9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{80E1FACD-CAB3-4525-A7FA-DB98B00FBEBE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{80E1FACD-CAB3-4525-A7FA-DB98B00FBEBE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{80E1FACD-CAB3-4525-A7FA-DB98B00FBEBE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{80E1FACD-CAB3-4525-A7FA-DB98B00FBEBE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{89CBED3F-C578-4696-BFB1-755F20B7A0C9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{89CBED3F-C578-4696-BFB1-755F20B7A0C9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{89CBED3F-C578-4696-BFB1-755F20B7A0C9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{89CBED3F-C578-4696-BFB1-755F20B7A0C9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
